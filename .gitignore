@@ -1,4 +1,7 @@
 node_modules/
+.next/
+coverage/
+*.tsbuildinfo
 .env
 .env.local
 
@@ -14,6 +17,8 @@ dist/
 web-build/
 *.apk
 *.aab
+web/test-results/
+web/playwright-report/
 
 # Logs
 *.log

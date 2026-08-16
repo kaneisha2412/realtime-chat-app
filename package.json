@@ -1,0 +1,16 @@
+{
+  "name": "relay-collaboration",
+  "version": "2.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.19.0",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @relay/api --filter @relay/web dev",
+    "build": "pnpm --filter @relay/api build && pnpm --filter @relay/web build",
+    "test": "pnpm --filter @relay/api test && pnpm --filter @relay/web test",
+    "typecheck": "pnpm --filter @relay/api typecheck && pnpm --filter @relay/web typecheck",
+    "lint": "pnpm --filter @relay/api lint && pnpm --filter @relay/web lint",
+    "db:generate": "pnpm --filter @relay/api db:generate",
+    "db:migrate": "pnpm --filter @relay/api db:migrate",
+    "db:seed": "pnpm --filter @relay/api db:seed"
+  }
+}
