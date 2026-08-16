@@ -1,0 +1,16 @@
+.git
+.github
+.next
+.vercel
+node_modules
+**/node_modules
+**/.next
+**/coverage
+**/dist
+*.log
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example

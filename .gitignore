@@ -15,6 +15,7 @@ server/data/
 .expo/
 dist/
 web-build/
+web/out/
 *.apk
 *.aab
 web/test-results/

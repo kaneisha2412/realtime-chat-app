@@ -89,6 +89,18 @@ pnpm build
 
 GitHub Actions runs the same checks against a PostgreSQL service for every pull request.
 
+## Deploy
+
+The production container serves the statically exported Next.js client and the Express/Socket.io
+API from one HTTPS origin, with PostgreSQL as a managed service. This keeps secure cookies and
+WebSockets straightforward in production.
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fkaneisha2412%2Frealtime-chat-app%2Ftree%2Fcodex%2Frealtime-chat-production)
+
+The included `render.yaml` generates `JWT_SECRET` inside Render and injects the managed database
+connection without committing either value. The Free plan is suitable for a portfolio demo but
+the web service sleeps when idle and the Free PostgreSQL database expires after 30 days.
+
 ## API surface
 
 | Area | Routes |
