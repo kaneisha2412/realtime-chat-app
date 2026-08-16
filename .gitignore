@@ -1,4 +1,7 @@
 node_modules/
+.next/
+coverage/
+*.tsbuildinfo
 .env
 .env.local
 
@@ -12,8 +15,11 @@ server/data/
 .expo/
 dist/
 web-build/
+web/out/
 *.apk
 *.aab
+web/test-results/
+web/playwright-report/
 
 # Logs
 *.log
