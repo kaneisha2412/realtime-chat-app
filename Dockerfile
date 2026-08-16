@@ -35,4 +35,4 @@ COPY --from=builder /app/server/prisma ./server/prisma
 COPY --from=builder /app/web/out ./web/out
 USER relay
 EXPOSE 10000
-CMD ["sh", "-c", "cd server && pnpm exec prisma migrate deploy && node dist/server.js"]
+CMD ["sh", "-c", "./server/node_modules/.bin/prisma migrate deploy --schema=./server/prisma/schema.prisma && node ./server/dist/server.js"]
